@@ -6,6 +6,8 @@ I build practical web products that are fast, functional, and user-focused. My w
 
 I’m pursuing my B.E. in Information Technology at Theem College of Engineering, Mumbai University, and I enjoy turning ideas into real software that solves meaningful problems.
 
+[![Ashutosh's github activity graph](https://vercel.app)](https://github.com)
+
 ## About
 
 - Full-stack web applications and REST APIs
